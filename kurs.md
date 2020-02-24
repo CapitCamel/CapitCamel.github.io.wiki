@@ -1,0 +1,34 @@
+# Тема ВКР: Разработка мобильного приложения для управления проектами
+
+**Объект исследований -** Программные продукты для управления проектами
+
+**Предмет исследования -** Гибкие методологии разработки
+
+**Цель моделирования -**  Определение процессов, на основе которых будут созданы программные продукты для управления проектами
+
+**Процессы верхнего уровня:**
+
+**А0:** Выполнение проекта.
+
+**А1:** Управление проектом с помошью тасктрекера.
+
+**А2:** Подготовка.
+
+**А3:** Исполнение.
+
+**А4:** Завершение.
+
+**Точка зрения:** Менеджер проекта
+
+**А0:**
+
+![none](https://github.com/CapitCamel/CapitCamel.github.io/blob/master/model.png)
+**Декомпозиция А0:**
+![none](https://github.com/CapitCamel/CapitCamel.github.io/blob/master/modelA0.png)
+**Декомпозиция А2:**
+![none](https://github.com/CapitCamel/CapitCamel.github.io/blob/master/modelA2.png)
+**Декомпозиция А3:**
+![none](https://github.com/CapitCamel/CapitCamel.github.io/blob/master/modelA3.png)
+
+![none](https://github.com/CapitCamel/CapitCamel.github.io/blob/master/modelDFD1.png)
+![none](https://github.com/CapitCamel/CapitCamel.github.io/blob/master/modelDFD2.png)
