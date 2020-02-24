@@ -30,5 +30,9 @@
 **Декомпозиция А3:**
 ![none](https://github.com/CapitCamel/CapitCamel.github.io/blob/master/modelA3.png)
 
+# DFD
+
+Определение основных средств автоматизации:
+
 ![none](https://github.com/CapitCamel/CapitCamel.github.io/blob/master/modelDFD1.png)
 ![none](https://github.com/CapitCamel/CapitCamel.github.io/blob/master/modelDFD2.png)
