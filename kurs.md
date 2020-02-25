@@ -61,3 +61,19 @@
 ![none](https://github.com/CapitCamel/CapitCamel.github.io/blob/master/umlka.png)
 
 # Определение числовых показателей для трудозатрат на разработку программных средств
+
+* Расчет не выровненных функциональных точек: 
+
+![none](https://github.com/CapitCamel/CapitCamel.github.io/blob/master/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA.PNG)
+
+* Расчет сложности разработки методом FPA/IFPUG:
+
+![none](https://github.com/CapitCamel/CapitCamel.github.io/blob/master/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA2.PNG)
+
+* Расчет трудозатрат на разработку «с нуля» методом COCOMO II:
+
+![none](https://github.com/CapitCamel/CapitCamel.github.io/blob/master/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA3.PNG)
+
+# Вывод
+
+Проектируемая система поможет ускорить и улучшить процесс управления проектами.
