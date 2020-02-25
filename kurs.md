@@ -59,3 +59,5 @@
 * Завершение идентификации всех модулей:
 
 ![none](https://github.com/CapitCamel/CapitCamel.github.io/blob/master/umlka.png)
+
+# Определение числовых показателей для трудозатрат на разработку программных средств
