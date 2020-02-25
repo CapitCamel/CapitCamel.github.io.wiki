@@ -34,9 +34,28 @@
 
 Определение основных средств автоматизации:
 
+* Определение конфигурации технических средств: сервер, рабочие станции (ПК), графические планшеты.
+
+* Определение конфигурации программных средств: многоуровневая (использующая удаленные БД и содержащая клиентскую часть).
+
+* Определение допустимых видов хранилищ и их размещения - базы данных на сервере, хранилища на ПК.
+
+**A32**
+
 ![none](https://github.com/CapitCamel/CapitCamel.github.io/blob/master/modelDFD1.png)
+
+**A33**
+
 ![none](https://github.com/CapitCamel/CapitCamel.github.io/blob/master/modelDFD2.png)
+
+* Завершение идентификации всех потоков:
 
 ![none](https://github.com/CapitCamel/CapitCamel.github.io/blob/master/dPB1IiD048RFtQTOzjuty53hGtYEsSM49bdPJV6WGeqKXGY25u-2le2KHcjBabUOVQDEDgQD88bwICZ-y_t_pWmPwTXHyJGCY9xuqPcZd92wWQCrlI23iUDEJfMSHln81bBHOy-F1HaSAYNFQsKS88AWL5oejdH5wXHuXi8aKC0QLlHBO_1evYWj8SVtPujXBIBjPNOIXLSepGpUO04RoD.png)
 
+* Завершение идентификации всех ролей:
+
 ![none](https://github.com/CapitCamel/CapitCamel.github.io/blob/master/UML2.png)
+
+* Завершение идентификации всех модулей:
+
+![none](https://github.com/CapitCamel/CapitCamel.github.io/blob/master/umlka.png)
